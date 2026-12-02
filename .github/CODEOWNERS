@@ -1,0 +1,7 @@
+# Default owner for everything
+*                                   @oleksiitarkov
+
+# Sensitive metadata: require lead/architect review
+/force-app/main/default/profiles/         @oleksiitarkov
+/force-app/main/default/permissionsets/   @oleksiitarkov
+/.github/workflows/                       @oleksiitarkov
